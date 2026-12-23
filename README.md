@@ -1,12 +1,24 @@
-# 한지석 <sub>hkg109</sub>
+<h1 align="center">한지석</h1>
 
-**Software Developer**<br>
-Full Stack & Information Systems, Hanyang University
+<p align="center"><b>SOFTWARE DEVELOPER</b><br>Full Stack &amp; Information Systems</p>
+
+<p align="center"><b>Hanyang University</b><br>Department of Information Systems</p>
+
+<br>
+
+<p align="center">
+<a href="mailto:hkg071009@gmail.com"><img alt="Email" src="https://img.shields.io/badge/hkg071009%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+<a href="https://hkg109-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2383E2?style=flat-square&logo=vercel&logoColor=white"></a>
+<a href="https://hkg109-portfolio.vercel.app/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2EA44F?style=flat-square&logo=readdotcv&logoColor=white"></a>
+<a href="https://github.com/hkg109"><img alt="GitHub" src="https://img.shields.io/badge/hkg109-181717?style=flat-square&logo=github&logoColor=white"></a>
+</p>
+
+<br>
+
+## About
 
 조직의 업무와 데이터를 분석해 실제로 쓰이는 정보시스템으로 만듭니다.<br>
 화면부터 서버, 데이터베이스, 배포까지 직접 개발합니다.
-
-<a href="https://hkg109-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-37352F?style=for-the-badge&logo=vercel&logoColor=white"></a> <a href="https://hkg109-portfolio.vercel.app/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-37352F?style=for-the-badge&logo=readdotcv&logoColor=white"></a> <a href="mailto:hkg071009@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-37352F?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
 ## Projects
 
