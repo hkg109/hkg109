@@ -1,4 +1,4 @@
-<h1 align="center">한지석</h1>
+<h1 align="center">HAN JISEOK</h1>
 
 <p align="center"><b>SOFTWARE DEVELOPER</b><br>Full Stack &amp; Information Systems</p>
 
