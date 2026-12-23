@@ -8,8 +8,8 @@
 
 <p align="center">
 <a href="mailto:hkg071009@gmail.com"><img alt="Email" src="https://img.shields.io/badge/hkg071009%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-<a href="https://hkg109-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2383E2?style=flat-square&logo=vercel&logoColor=white"></a>
-<a href="https://hkg109-portfolio.vercel.app/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2EA44F?style=flat-square&logo=readdotcv&logoColor=white"></a>
+<a href="https://hkg109.cloud"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2383E2?style=flat-square&logo=vercel&logoColor=white"></a>
+<a href="https://hkg109.cloud/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-2EA44F?style=flat-square&logo=readdotcv&logoColor=white"></a>
 <a href="https://github.com/hkg109"><img alt="GitHub" src="https://img.shields.io/badge/hkg109-181717?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
@@ -24,7 +24,7 @@
 
 <table>
 <tr>
-<td width="42%"><a href="https://hkg109-portfolio.vercel.app/projects/council-platform"><img alt="Council Platform" src="https://hkg109-portfolio.vercel.app/images/council-platform.webp"></a></td>
+<td width="42%"><a href="https://hkg109.cloud/projects/council-platform"><img alt="Council Platform" src="https://hkg109.cloud/images/council-platform.webp"></a></td>
 <td>
 <h3>Council Platform</h3>
 업무, 일정, 회의록, 재무 문서를 ERP처럼 하나로 통합한 학생회 운영 플랫폼. 학생 건의는 접수부터 답변까지 CRM 관점으로 관리합니다.
@@ -33,11 +33,11 @@
 화면과 서버 로직, 데이터베이스 설계, 직책별 권한 정책, 실시간 공동 편집 구현
 <br><br>
 <sub>2026.10 – 2026.12</sub><br>
-<a href="https://hkg109-portfolio.vercel.app/projects/council-platform">Details</a>&nbsp;&nbsp;<a href="https://council-platform-blue.vercel.app">Live site</a>&nbsp;&nbsp;<a href="https://github.com/INFOSYS-COUNCIL/council-platform">Code</a>
+<a href="https://hkg109.cloud/projects/council-platform">Details</a>&nbsp;&nbsp;<a href="https://council-platform-blue.vercel.app">Live site</a>&nbsp;&nbsp;<a href="https://github.com/INFOSYS-COUNCIL/council-platform">Code</a>
 </td>
 </tr>
 <tr>
-<td width="42%"><a href="https://hkg109-portfolio.vercel.app/projects/ah-matda"><img alt="아 맞다, 인생!" src="https://hkg109-portfolio.vercel.app/images/ah-matda.webp"></a></td>
+<td width="42%"><a href="https://hkg109.cloud/projects/ah-matda"><img alt="아 맞다, 인생!" src="https://hkg109.cloud/images/ah-matda.webp"></a></td>
 <td>
 <h3>아 맞다, 인생!</h3>
 진로, 군 복무, 교환학생 조건을 넣으면 가능한 학업 계획을 계산하고 비교해 주는 의사결정지원시스템(DSS)
@@ -48,11 +48,11 @@
 🥈 정보시스템학과 해커톤 Sprint 트랙 2위 (상위 트랙)
 <br><br>
 <sub>2026.11</sub><br>
-<a href="https://hkg109-portfolio.vercel.app/projects/ah-matda">Details</a>&nbsp;&nbsp;<a href="https://github.com/hkg109/infosys-hackathon-corrected">Code</a>
+<a href="https://hkg109.cloud/projects/ah-matda">Details</a>&nbsp;&nbsp;<a href="https://github.com/hkg109/infosys-hackathon-corrected">Code</a>
 </td>
 </tr>
 <tr>
-<td width="42%"><a href="https://hkg109-portfolio.vercel.app/projects/gyonyang-pick"><img alt="Gyonyang Pick" src="https://hkg109-portfolio.vercel.app/images/gyonyang-pick.webp"></a></td>
+<td width="42%"><a href="https://hkg109.cloud/projects/gyonyang-pick"><img alt="Gyonyang Pick" src="https://hkg109.cloud/images/gyonyang-pick.webp"></a></td>
 <td>
 <h3>Gyonyang Pick</h3>
 빈 시간, 학점, 수강 제한을 함께 따져 맞는 교양 과목을 추천하는 의사결정지원 서비스 '교냥픽'
@@ -61,11 +61,11 @@
 첫 MVP, 시간 선택과 과목 검색, 지망 관리, 리포트, 관리자 화면 구현
 <br><br>
 <sub>2026.11 – 2026.12</sub><br>
-<a href="https://hkg109-portfolio.vercel.app/projects/gyonyang-pick">Details</a>&nbsp;&nbsp;<a href="https://gyonyang-pick.vercel.app">Live site</a>&nbsp;&nbsp;<a href="https://github.com/hkg109/gyonyang-pick">Code</a>
+<a href="https://hkg109.cloud/projects/gyonyang-pick">Details</a>&nbsp;&nbsp;<a href="https://gyonyang-pick.vercel.app">Live site</a>&nbsp;&nbsp;<a href="https://github.com/hkg109/gyonyang-pick">Code</a>
 </td>
 </tr>
 <tr>
-<td width="42%"><a href="https://hkg109-portfolio.vercel.app/projects/hjs-study"><img alt="HJS STUDY" src="https://hkg109-portfolio.vercel.app/images/hjs-study.webp"></a></td>
+<td width="42%"><a href="https://hkg109.cloud/projects/hjs-study"><img alt="HJS STUDY" src="https://hkg109.cloud/images/hjs-study.webp"></a></td>
 <td>
 <h3>HJS STUDY</h3>
 강의 자료를 작성하고 과목별로 분류해 공개하는 학습 콘텐츠 관리 시스템(CMS)
@@ -74,7 +74,7 @@
 기획과 디자인, 화면과 서버, 데이터베이스, 배포까지 전부 담당
 <br><br>
 <sub>2026.09 – 2026.12</sub><br>
-<a href="https://hkg109-portfolio.vercel.app/projects/hjs-study">Details</a>&nbsp;&nbsp;<a href="https://my-hyu-study-site.vercel.app">Live site</a>&nbsp;&nbsp;<a href="https://github.com/hkg109/my-hyu-study-site">Code</a>
+<a href="https://hkg109.cloud/projects/hjs-study">Details</a>&nbsp;&nbsp;<a href="https://my-hyu-study-site.vercel.app">Live site</a>&nbsp;&nbsp;<a href="https://github.com/hkg109/my-hyu-study-site">Code</a>
 </td>
 </tr>
 </table>
