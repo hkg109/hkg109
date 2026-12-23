@@ -83,7 +83,7 @@ Full Stack & Information Systems, Hanyang University
 <table>
 <tr><td>학력</td><td><b>한양대학교 서울캠퍼스 정보시스템학과</b></td><td>2026 – 재학 중</td></tr>
 <tr><td>수상</td><td><b>정보시스템학과 해커톤 Sprint 트랙 2위 (상위 트랙)</b><br>아 맞다, 인생!</td><td>2026.11</td></tr>
-<tr><td>활동</td><td><b>정보시스템학과 부학생회장</b><br>제17대 학생회 가온, 운영 플랫폼 개발</td><td>2027 예정</td></tr>
-<tr><td>활동</td><td><b>한양대학교 중앙동아리 FORIF SW팀원</b><br>동아리 공식 웹사이트 개발</td><td>2026 – 2027</td></tr>
-<tr><td>활동</td><td><b>정보시스템학과 학생회 홍보국원</b><br>제16대 학생회 휘연, 9월 행사용 모의투자 게임 개발</td><td>2026</td></tr>
+<tr><td rowspan="3">활동</td><td><b>정보시스템학과 학생회 홍보국원</b><br>제16대 학생회 휘연, 9월 행사용 모의투자 게임 개발</td><td>2026</td></tr>
+<tr><td><b>한양대학교 중앙동아리 FORIF SW팀원</b><br>동아리 공식 웹사이트 개발</td><td>2026 – 2027</td></tr>
+<tr><td><b>정보시스템학과 부학생회장</b><br>제17대 학생회 가온, 운영 플랫폼 개발</td><td>2027 예정</td></tr>
 </table>
